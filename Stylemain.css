@@ -1,0 +1,64 @@
+table, td, th { 
+                border: 1px solid black;
+            } 
+            table {
+                border-collapse: collapse;
+            }
+            td, th {
+                padding: 10px;
+            }
+            body {
+                background-color: lightcoral
+            }
+            h1 {
+                color: #800020;
+            }
+            p {
+                font-size: 20px 
+            }
+            hr {
+                border: 1px solid black
+            }
+
+            .wild {
+                background-image: url("images revision/wildanimal.jpg");
+                background-position: center;
+                background-size: 100% 100%;
+            }
+            .wild table {
+                background-color:ivory;
+            }
+            .wild th {
+                background-color:darkgreen;
+                color: white;
+            }
+            .wild td {
+                color: black;
+            }
+            main {
+                background-image:url("images revision/main.jpg");
+                background-size:cover;
+                background-position: center;
+            }
+            .textt  p {
+                background-color:#064E3B;
+                color:goldenrod
+                
+            }
+            .textt h3 {
+                color:darkred
+            }
+            .fact {
+                color:ivory;
+
+            }
+            
+            article {
+                color:ivory;
+            }
+            footer {
+                color:black;
+            }
+            footer a {
+                color:darkblue
+            }
