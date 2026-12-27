@@ -1,0 +1,75 @@
+
+    body {
+        background-color: black;
+    }
+
+#quotee {
+    background-image: url("zen.jpg");
+    background-position: center;
+    background-size:cover;
+    dt {
+        color:ivory;
+    }
+    h2 {
+        color:gold;
+    }
+    footer {
+        color:#E0CFA9;
+    }
+}
+#discoveries {
+    background-image: url("science.jpg");
+    background-position:center;
+    background-size:cover;
+    ol {
+        color:#075E43;
+    }
+    h2 {
+        color:gold;
+    }
+    
+}
+#about {
+    background-image: url(about.jpg);
+    background-position: center 85%;
+    background-size: cover;
+    ol {
+        color:yellowgreen;
+    }
+    h2 {
+        color:gold;
+    }
+}
+#interest {
+    background-image: url("interests.jpg");
+    background-position:center;
+    background-size:cover;
+    ol {
+        color:ivory;
+    }
+    h2 {
+        color:gold;
+    }
+    
+}
+nav {
+    background-color:paleturquoise;
+    color:chocolate
+}
+h1 {
+    background-color:paleturquoise;
+    color:goldenrod;
+}
+#foot {
+    background-color: whitesmoke;
+    p {
+        color:rgb(0, 0, 0);
+    }
+    h3 {
+        color:darkblue
+    }
+}
+#notice {
+    background-color:black;
+    color: red;
+}
