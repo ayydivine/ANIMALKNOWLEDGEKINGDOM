@@ -1,64 +1,35 @@
-table, td, th { 
-                border: 1px solid black;
-            } 
-            table {
-                border-collapse: collapse;
-            }
-            td, th {
-                padding: 10px;
-            }
-            body {
-                background-color: lightcoral
-            }
-            h1 {
-                color: #800020;
-            }
-            p {
-                font-size: 20px 
-            }
-            hr {
-                border: 1px solid black
-            }
+body {
+    background-image: url("images revision/wildanimal.jpg");
+    background-color: black;
+    color: ivory;
+    font-size: 20px;
+    body h2 {
+        font-size: 30px;
+    }
+}
+header {
+    font-size: 25px;
+    color:orange;
+}
+body h1 {
+    color:red;
+}
+body h3 {
+    color:red;
+}
+.question {
+    border:2px solid darkgreen;
+    padding:15px;
+    margin:15px;
+    border-radius: 10px;
+    background-color: lightgreen;
+    
+}
+details p {
+    color:black;
+}
+hr {
+    
 
-            .wild {
-                background-image: url("images revision/wildanimal.jpg");
-                background-position: center;
-                background-size: 100% 100%;
-            }
-            .wild table {
-                background-color:ivory;
-            }
-            .wild th {
-                background-color:darkgreen;
-                color: white;
-            }
-            .wild td {
-                color: black;
-            }
-            main {
-                background-image:url("images revision/main.jpg");
-                background-size:cover;
-                background-position: center;
-            }
-            .textt  p {
-                background-color:#064E3B;
-                color:goldenrod
-                
-            }
-            .textt h3 {
-                color:darkred
-            }
-            .fact {
-                color:ivory;
-
-            }
-            
-            article {
-                color:ivory;
-            }
-            footer {
-                color:black;
-            }
-            footer a {
-                color:darkblue
-            }
+    margin: 20px;
+}

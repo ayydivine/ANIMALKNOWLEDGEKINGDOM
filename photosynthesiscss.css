@@ -1,0 +1,38 @@
+header {
+    color:red;
+}
+body {
+    background-color:darkgreen;
+    color:ivory;
+    font-size: 20px;
+    background-image: url("images revision/phbg.jpg");
+    background-size: cover;
+}
+body h3 {
+    color:red
+}
+article {
+    border: 2px solid black;
+    border-color: lime;
+    border-radius: 10px;
+    margin: 15px;
+    padding: 15px;
+}
+div {
+     border: 2px solid black;
+    border-color: lime;
+    border-radius: 10px;
+    margin: 15px;
+    padding: 15px;
+    background-color:goldenrod;
+}
+span {
+    color:blue;
+    background-color: whitesmoke;
+  
+}
+#idk {
+    color:blue
+}
+
+    
